@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 100" width="380" height="100">
+  <defs>
+    <clipPath id="wintonClipLMinimal">
+      <rect x="19" y="19" width="152" height="62" rx="7" />
+    </clipPath>
+    <clipPath id="wintonClipRMinimal">
+      <rect x="209" y="19" width="152" height="62" rx="7" />
+    </clipPath>
+  </defs>
+
+  <path
+    fill="#ffffff"
+    fill-rule="evenodd"
+    d="
+      M 25 12 H 165 A 13 13 0 0 1 178 25 V 75 A 13 13 0 0 1 165 88 H 25 A 13 13 0 0 1 12 75 V 25 A 13 13 0 0 1 25 12 Z
+      M 26 19 A 7 7 0 0 0 19 26 V 74 A 7 7 0 0 0 26 81 H 164 A 7 7 0 0 0 171 74 V 26 A 7 7 0 0 0 164 19 Z
+      M 215 12 H 355 A 13 13 0 0 1 368 25 V 75 A 13 13 0 0 1 355 88 H 215 A 13 13 0 0 1 202 75 V 25 A 13 13 0 0 1 215 12 Z
+      M 216 19 A 7 7 0 0 0 209 26 V 74 A 7 7 0 0 0 216 81 H 354 A 7 7 0 0 0 361 74 V 26 A 7 7 0 0 0 354 19 Z
+    "
+  />
+  <rect x="175" y="24" width="30" height="9" fill="#ffffff" />
+
+  <polygon points="38,83 96,17 120,17 62,83" fill="#ffffff" fill-opacity="0.16" clip-path="url(#wintonClipLMinimal)" />
+  <polygon points="84,83 142,17 154,17 96,83" fill="#ffffff" fill-opacity="0.10" clip-path="url(#wintonClipLMinimal)" />
+  <polygon points="228,83 286,17 310,17 252,83" fill="#ffffff" fill-opacity="0.16" clip-path="url(#wintonClipRMinimal)" />
+  <polygon points="274,83 332,17 344,17 286,83" fill="#ffffff" fill-opacity="0.10" clip-path="url(#wintonClipRMinimal)" />
+</svg>

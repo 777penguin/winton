@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 100" width="380" height="100">
+  <defs>
+    <linearGradient id="wintonFrameFrosted" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="48%" stop-color="#cbd5e1" />
+      <stop offset="100%" stop-color="#e2e8f0" />
+    </linearGradient>
+    <linearGradient id="wintonLensFrosted" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d8e0eb" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#9aa7b8" stop-opacity="0.82" />
+      <stop offset="100%" stop-color="#64748b" stop-opacity="0.72" />
+    </linearGradient>
+    <linearGradient id="wintonSheenFrosted" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.0" />
+    </linearGradient>
+    <clipPath id="wintonClipLFrosted">
+      <rect x="19" y="19" width="152" height="62" rx="8" />
+    </clipPath>
+    <clipPath id="wintonClipRFrosted">
+      <rect x="209" y="19" width="152" height="62" rx="8" />
+    </clipPath>
+  </defs>
+
+  <rect x="12" y="12" width="166" height="76" rx="13" fill="url(#wintonFrameFrosted)" />
+  <rect x="202" y="12" width="166" height="76" rx="13" fill="url(#wintonFrameFrosted)" />
+  <rect x="174" y="24" width="32" height="10" rx="2.5" fill="url(#wintonFrameFrosted)" />
+
+  <rect x="17" y="17" width="156" height="66" rx="10" fill="#06080e" />
+  <rect x="207" y="17" width="156" height="66" rx="10" fill="#06080e" />
+
+  <rect x="19" y="19" width="152" height="62" rx="8" fill="url(#wintonLensFrosted)" />
+  <rect x="209" y="19" width="152" height="62" rx="8" fill="url(#wintonLensFrosted)" />
+
+  <polygon points="34,84 102,16 148,16 80,84" fill="url(#wintonSheenFrosted)" clip-path="url(#wintonClipLFrosted)" />
+  <polygon points="224,84 292,16 338,16 270,84" fill="url(#wintonSheenFrosted)" clip-path="url(#wintonClipRFrosted)" />
+</svg>

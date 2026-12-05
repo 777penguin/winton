@@ -1,0 +1,35 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Rust / Tauri
+src-tauri/target/
+src-tauri/WixTools/
+*.pdb
+
+# Local Proprietary Game Extracts & User Library (NEVER COMMIT)
+local-library/
+OWExtracts/
+true.json
+*.owmdl
+*.owmat
+*.owentity
+*.owanim
+*.owanimclip
+*.dds
+*.ogg
+DataTool.exe
+
+# Logs & Env
+*.log
+.env
+.env.*
+!.env.example
+
+# Local Agent Config & CI Helpers
+.agents/
+.github/
+AGENTS.md
+skills-lock.json
